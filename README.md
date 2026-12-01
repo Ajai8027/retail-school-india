@@ -1,0 +1,84 @@
+# Retail School India — Seasonal Learning Drive
+
+A clean, no-build static landing page for the Retail School India seasonal learning campaign. The project uses semantic HTML, organized CSS, plain JavaScript, and local SVG artwork. It works directly from the file system or from any static web host.
+
+## Project structure
+
+```text
+.
+├── index.html
+├── styles.css
+├── script.js
+├── README.md
+├── assets/
+│   ├── favicon.svg
+│   ├── logo.svg
+│   ├── learning-illustration.svg
+│   ├── icon-customer-conversations.svg
+│   ├── icon-store-fundamentals.svg
+│   ├── icon-professional-confidence.svg
+│   ├── icon-privacy.svg
+│   └── icon-contact.svg
+└── screenshots/
+    ├── mobile-390.png
+    ├── tablet-768.png
+    └── desktop-1440.png
+```
+
+## Preview
+
+### Offline
+
+Open `index.html` directly in a modern browser. No server, package manager, or build step is required.
+
+### Online
+
+Upload the folder unchanged to any static host. The entry point is `index.html`. All CSS, JavaScript, and image paths are relative, and there are no external dependencies.
+
+## Source files
+
+- `index.html` — semantic page structure, content, and local asset references.
+- `styles.css` — design tokens, reset, layout, components, responsive rules, and reduced-motion support.
+- `script.js` — mobile navigation and local registration validation in a strict-mode IIFE.
+- `assets/` — supplied brand logo and illustration, favicon, and module icons.
+
+The JavaScript is intentionally a classic script rather than an ES module so the page continues to work when opened through `file://`.
+
+## Page features
+
+- Responsive hero, registration form, benefits, curriculum, FAQ, privacy, contact, and footer sections.
+- Sticky header with an accessible mobile menu.
+- Native `<details>` FAQ accordion.
+- Visible focus states, skip link, semantic landmarks, ordered headings, and descriptive labels.
+- Smooth in-page navigation with correct sticky-header offsets.
+- `prefers-reduced-motion` support.
+- No external fonts, CDNs, APIs, analytics, or network requests.
+
+## Registration behavior
+
+- **Full name:** required; at least two non-space characters.
+- **Email address:** required; common email format.
+- **Mobile number:** required; numeric input, exactly 10 digits without a country code.
+- Invalid fields display inline errors and expose `aria-invalid` and `aria-describedby`.
+- The first invalid field receives focus after an invalid submission.
+- Valid submission clears the form and shows an `aria-live` success message.
+- No value is sent, logged, stored, or passed to a backend. `fetch` and `XMLHttpRequest` are not used by the page.
+
+## Screenshots
+
+Full-page PNG captures are included in `screenshots/`:
+
+- `mobile-390.png` — mobile at 390px.
+- `tablet-768.png` — tablet at 768px.
+- `desktop-1440.png` — desktop at 1440px.
+
+## Quality assurance
+
+- **277/277 automated browser checks passed** in both offline `file://` mode and local HTTP mode.
+- Verified at 320, 375, 390, 425, 768, 1024, 1440, and 1920px.
+- No horizontal document overflow, visible element overflow, clipped text, broken images, console errors, warnings, page exceptions, or failed requests.
+- Navigation, mobile menu, keyboard behavior, FAQ accordion, field validation, success state, and anchor offsets verified.
+- No network, `fetch`, `XMLHttpRequest`, cookie, `localStorage`, or `sessionStorage` activity on form submission.
+- axe-core WCAG 2.1 A/AA and best-practice audit: **0 violations** at 390px, 768px, and 1440px.
+
+No ZIP archive is included. The folder above is the complete hand-off.

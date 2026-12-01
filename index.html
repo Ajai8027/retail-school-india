@@ -1,0 +1,473 @@
+<!doctype html>
+<!--
+  Retail School India — Seasonal Learning Drive
+
+  No-build static site: open index.html directly or upload the folder to any
+  static host. All styles, behaviour, and artwork are local files.
+  Registration validation is local to the browser session; no personal data is
+  sent, logged, or stored.
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#087F73" />
+    <meta name="color-scheme" content="light" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      name="description"
+      content="Join Retail School India's seasonal learning drive and build practical skills for customer-facing retail roles."
+    />
+    <meta property="og:title" content="Retail School India | Seasonal Learning Drive" />
+    <meta
+      property="og:description"
+      content="Build retail skills. Open new opportunities. Register your interest in the next cohort."
+    />
+    <meta property="og:type" content="website" />
+    <title>Retail School India | Build Retail Skills</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body id="top">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <!-- ======================================================================
+         Header
+         ====================================================================== -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Retail School India home">            <img
+              class="brand-logo"
+              src="assets/logo.svg"
+              width="280"
+              height="64"
+              alt=""
+            />
+        </a>
+
+        <nav class="primary-nav" aria-label="Primary">
+          <button
+            class="nav-toggle"
+            id="nav-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="primary-menu"
+          >
+            <span class="visually-hidden nav-label">Open navigation menu</span>
+            <span class="nav-toggle-icon" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </span>
+          </button>
+
+          <div class="nav-menu" id="primary-menu">
+            <ul class="nav-list">
+              <li><a class="nav-link" href="#why-join">Why join</a></li>
+              <li><a class="nav-link" href="#curriculum">What you learn</a></li>
+              <li><a class="nav-link" href="#faqs">FAQs</a></li>
+            </ul>
+            <a class="btn nav-cta" href="#register">
+              Register now
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <!-- ====================================================================
+           Hero and registration
+           ==================================================================== -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Seasonal learning drive</p>
+            <h1 class="hero-title" id="hero-title">
+              Build retail skills.
+              <span>Open new opportunities.</span>
+            </h1>
+            <p class="hero-description">
+              Join a practical learning journey designed for people ready to grow in
+              customer-facing retail roles.
+            </p>
+
+            <ul class="benefit-list">
+              <li>Practical, beginner-friendly modules</li>
+              <li>Flexible online learning format</li>
+              <li>Guidance for your next career step</li>
+            </ul>
+
+            <a class="btn hero-cta" href="#register">
+              Start registration
+              <span aria-hidden="true">→</span>
+            </a>
+
+            <p class="hero-secondary">
+              Learn at your pace
+              <span class="dot" aria-hidden="true">•</span>
+              Grow with confidence
+            </p>
+          </div>
+
+          <div class="hero-visual">
+            <div class="illustration-frame">              <img
+                class="hero-illustration"
+                src="assets/learning-illustration.svg"
+                width="680"
+                height="490"
+                alt=""
+                aria-hidden="true"
+              />
+            </div>
+
+            <section
+              class="register-card"
+              id="register"
+              aria-labelledby="register-title"
+            >
+              <div class="register-heading">
+                <h2 class="register-title" id="register-title">Get early access</h2>
+                <p class="register-subtitle">
+                  Register your interest in the next cohort.
+                </p>
+              </div>
+
+              <form class="register-form" id="registration-form" novalidate>
+                <div class="form-grid">
+                  <div class="form-field">
+                    <label class="form-label" for="full-name">Full name</label>
+                    <input
+                      class="form-input"
+                      id="full-name"
+                      name="fullName"
+                      type="text"
+                      placeholder="Your full name"
+                      autocomplete="name"
+                      maxlength="80"
+                      required
+                    />
+                    <p class="form-error" id="full-name-error" hidden></p>
+                  </div>
+
+                  <div class="form-field">
+                    <label class="form-label" for="email">Email address</label>
+                    <input
+                      class="form-input"
+                      id="email"
+                      name="email"
+                      type="email"
+                      placeholder="you@example.com"
+                      autocomplete="email"
+                      maxlength="254"
+                      required
+                    />
+                    <p class="form-error" id="email-error" hidden></p>
+                  </div>
+
+                  <div class="form-field">
+                    <label class="form-label" for="mobile">Mobile number</label>
+                    <input
+                      class="form-input"
+                      id="mobile"
+                      name="mobile"
+                      type="tel"
+                      placeholder="10-digit number"
+                      autocomplete="tel-national"
+                      inputmode="numeric"
+                      maxlength="15"
+                      required
+                    />
+                    <p class="form-error" id="mobile-error" hidden></p>
+                  </div>
+
+                  <button class="btn form-submit" type="submit">
+                    Submit interest
+                    <span aria-hidden="true">→</span>
+                  </button>
+
+                  <p class="form-helper">
+                    By registering, you agree to be contacted about the program.
+                  </p>
+
+                  <div
+                    class="form-feedback"
+                    id="form-feedback"
+                    role="status"
+                    aria-live="polite"
+                    aria-atomic="true"
+                  ></div>
+                </div>
+              </form>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           Why join
+           ==================================================================== -->
+      <section
+        class="section section--pale"
+        id="why-join"
+        aria-labelledby="why-join-title"
+      >
+        <div class="container why-grid">
+          <div class="why-intro">
+            <p class="section-eyebrow">Why join</p>
+            <h2 class="section-title" id="why-join-title">
+              Made for the way retail works
+            </h2>
+            <p class="section-lead">
+              Build confidence in communication, service, and day-to-day store
+              operations with approachable learning content.
+            </p>
+
+            <div class="promise">
+              <span class="promise-mark" aria-hidden="true">✓</span>
+              <div>
+                <p class="promise-title">Learn. Apply. Grow.</p>
+                <p class="promise-text">
+                  A practical approach to building everyday retail confidence.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-list">
+            <article class="feature-card">
+              <span class="feature-number" aria-hidden="true">01</span>
+              <h3 class="feature-title">Practical focus</h3>
+              <p class="feature-text">
+                Work through approachable content shaped around real customer-facing
+                situations.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <span class="feature-number" aria-hidden="true">02</span>
+              <h3 class="feature-title">Beginner friendly</h3>
+              <p class="feature-text">
+                Start with the fundamentals, whether you are exploring retail for the
+                first time or refreshing your skills.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <span class="feature-number" aria-hidden="true">03</span>
+              <h3 class="feature-title">Flexible format</h3>
+              <p class="feature-text">
+                Learn online at a pace that fits around your day-to-day routine.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           Curriculum
+           ==================================================================== -->
+      <section
+        class="section section--cream"
+        id="curriculum"
+        aria-labelledby="curriculum-title"
+      >
+        <div class="container">
+          <header class="curriculum-header">
+            <div>
+              <p class="section-eyebrow">What you learn</p>
+              <h2 class="section-title" id="curriculum-title">
+                Practical skills for everyday retail
+              </h2>
+            </div>
+            <p class="curriculum-intro">
+              Build the confidence to handle real customer moments, store routines, and
+              the teamwork that keeps things moving.
+            </p>
+          </header>
+
+          <div class="curriculum-grid">
+            <article class="module-card">
+              <div class="module-top">
+                <span class="icon-badge" aria-hidden="true"><img src="assets/icon-customer-conversations.svg" alt="" /></span>
+                <span class="module-number" aria-hidden="true">01</span>
+              </div>
+              <h3 class="module-title">Customer conversations</h3>
+              <p class="module-text">
+                Listen actively, respond clearly, and help shoppers make informed
+                choices.
+              </p>
+            </article>
+
+            <article class="module-card">
+              <div class="module-top">
+                <span class="icon-badge" aria-hidden="true"><img src="assets/icon-store-fundamentals.svg" alt="" /></span>
+                <span class="module-number" aria-hidden="true">02</span>
+              </div>
+              <h3 class="module-title">Store fundamentals</h3>
+              <p class="module-text">
+                Explore merchandising, stock awareness, and everyday retail routines.
+              </p>
+            </article>
+
+            <article class="module-card">
+              <div class="module-top">
+                <span class="icon-badge" aria-hidden="true"><img src="assets/icon-professional-confidence.svg" alt="" /></span>
+                <span class="module-number" aria-hidden="true">03</span>
+              </div>
+              <h3 class="module-title">Professional confidence</h3>
+              <p class="module-text">
+                Practice teamwork, reliability, and problem-solving skills.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           FAQs
+           ==================================================================== -->
+      <section class="section section--white" id="faqs" aria-labelledby="faqs-title">
+        <div class="container faq-grid">
+          <div class="faq-intro">
+            <p class="section-eyebrow">FAQs</p>
+            <h2 class="section-title" id="faqs-title">A few things to know</h2>
+            <p class="faq-description">
+              Clear answers before you share your interest in the seasonal learning
+              drive.
+            </p>
+            <a class="faq-contact-link" href="#contact">
+              Still have a question?
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary class="faq-question">Who can register?</summary>
+              <div class="faq-answer">
+                <p>
+                  Anyone interested in introductory retail skills may register their
+                  interest.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">Is there a job guarantee?</summary>
+              <div class="faq-answer">
+                <p>
+                  No. This page offers learning information and does not promise
+                  placement.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">Will my form contact a server?</summary>
+              <div class="faq-answer">
+                <p>
+                  No. For this implementation, the form is validated locally and shows
+                  an on-page success confirmation. No details are sent or stored.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           Privacy and contact
+           ==================================================================== -->
+      <section class="section section--cream" aria-labelledby="info-title">
+        <div class="container">
+          <header class="info-header">
+            <p class="section-eyebrow">Good to know</p>
+            <h2 class="section-title" id="info-title">Privacy and contact</h2>
+          </header>
+
+          <div class="info-grid">
+            <article class="info-card" id="privacy" tabindex="-1">
+              <span class="icon-badge" aria-hidden="true"><img src="assets/icon-privacy.svg" alt="" /></span>
+              <h3 class="info-title">Privacy</h3>
+              <p class="info-text">
+                The registration form runs entirely in your browser. It does not send,
+                save, or log the details you enter, and no information is shared with
+                third parties. Submitting the form only shows an on-page confirmation
+                for this browsing session.
+              </p>
+            </article>
+
+            <article class="info-card" id="contact" tabindex="-1">
+              <span class="icon-badge" aria-hidden="true"><img src="assets/icon-contact.svg" alt="" /></span>
+              <h3 class="info-title">Contact</h3>
+              <p class="info-text">
+                For general questions about Retail School India or the seasonal
+                learning drive, reach out through the official program channel where
+                this campaign was shared. This page does not send messages or collect
+                contact details.
+              </p>
+            </article>
+          </div>
+
+          <p class="info-note">
+            Registration is an expression of interest only. It does not guarantee
+            placement, certification, scholarships, or program start dates.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- ======================================================================
+         Footer
+         ====================================================================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="footer-brand-row">
+              <span class="footer-mark" aria-hidden="true"></span>
+              <div>
+                <p class="footer-brand-name">Retail School India</p>
+                <p class="footer-motto">Learn. Apply. Grow.</p>
+              </div>
+            </div>
+            <p class="footer-text">
+              Practical learning for people building confidence in customer-facing
+              retail roles.
+            </p>
+          </div>
+
+          <nav class="footer-column" aria-label="Footer navigation">
+            <h2 class="footer-heading">Explore</h2>
+            <ul class="footer-links">
+              <li><a class="footer-link" href="#why-join">Why join</a></li>
+              <li><a class="footer-link" href="#curriculum">What you learn</a></li>
+              <li><a class="footer-link" href="#faqs">FAQs</a></li>
+              <li><a class="footer-link" href="#register">Register now</a></li>
+            </ul>
+          </nav>
+
+          <div class="footer-column">
+            <h2 class="footer-heading">Program</h2>
+            <ul class="footer-links">
+              <li><a class="footer-link" href="#privacy">Privacy</a></li>
+              <li><a class="footer-link" href="#contact">Contact</a></li>
+              <li><a class="footer-link" href="#top">Back to top</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2026 Retail School India</p>
+          <p>Seasonal learning drive</p>
+        </div>
+      </div>
+    </footer>
+
+  </body>
+</html>
