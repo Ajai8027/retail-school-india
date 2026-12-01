@@ -2,6 +2,12 @@
 
 A clean, no-build static landing page for the Retail School India seasonal learning campaign. The project uses semantic HTML, organized CSS, plain JavaScript, and local SVG artwork. It works directly from the file system or from any static web host.
 
+## Live links
+
+- **Website:** https://retail-school-india.vercel.app
+- **GitHub repository:** https://github.com/Ajai8027/retail-school-india
+- **Vercel project:** https://vercel.com/ajaikarthicks-projects/retail-school-india
+
 ## Project structure
 
 ```text
