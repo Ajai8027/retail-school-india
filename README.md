@@ -27,6 +27,7 @@ A clean, no-build static landing page for the Retail School India seasonal learn
 │   └── icon-contact.svg
 └── screenshots/
     ├── mobile-390.png
+    ├── mobile-preview-390.png
     ├── tablet-768.png
     └── desktop-1440.png
 ```
@@ -72,11 +73,12 @@ The JavaScript is intentionally a classic script rather than an ES module so the
 
 ## Screenshots
 
-Full-page PNG captures are included in `screenshots/`:
+PNG captures are included in `screenshots/`:
 
-- `mobile-390.png` — mobile at 390px.
-- `tablet-768.png` — tablet at 768px.
-- `desktop-1440.png` — desktop at 1440px.
+- `mobile-preview-390.png` — phone-viewport preview at 390×844, showing exactly what fits on a mobile screen.
+- `mobile-390.png` — full-page mobile capture at 390px.
+- `tablet-768.png` — full-page tablet capture at 768px.
+- `desktop-1440.png` — full-page desktop capture at 1440px.
 
 ## Quality assurance
 
