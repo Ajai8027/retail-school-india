@@ -14,11 +14,16 @@ A clean, no-build static landing page for the Retail School India seasonal learn
 .
 ├── index.html
 ├── index-mobile-preview.png
+├── manifest.webmanifest
 ├── styles.css
 ├── script.js
 ├── README.md
 ├── assets/
 │   ├── favicon.svg
+│   ├── apple-touch-icon.png
+│   ├── icon-192.png
+│   ├── icon-512.png
+│   ├── icon-maskable-512.png
 │   ├── logo.svg
 │   ├── learning-illustration.svg
 │   ├── icon-customer-conversations.svg
@@ -43,6 +48,19 @@ Open `index.html` directly in a modern browser. No server, package manager, or b
 
 Upload the folder unchanged to any static host. The entry point is `index.html`. All CSS, JavaScript, and image paths are relative, and there are no external dependencies.
 
+### Live preview on a phone
+
+Open **https://retail-school-india.vercel.app** on your phone. The responsive layout automatically shows the mobile design.
+
+To install it as an app-style shortcut with the Retail School icon:
+
+- **iPhone (Safari):** Share → **Add to Home Screen** → **Add**.
+- **Android (Chrome):** **⋮** menu → **Add to Home screen** (or **Install app**).
+
+The site includes `manifest.webmanifest`, PNG app icons, an Apple touch icon, and the matching meta tags, so the installed shortcut opens full-screen with the brand icon.
+
+Google Drive does not render HTML files as live websites on mobile — it shows the source or offers a download. Use the live URL above for an interactive preview.
+
 ## Source files
 
 - `index.html` — semantic page structure, content, and local asset references.
@@ -60,6 +78,7 @@ The JavaScript is intentionally a classic script rather than an ES module so the
 - Visible focus states, skip link, semantic landmarks, ordered headings, and descriptive labels.
 - Smooth in-page navigation with correct sticky-header offsets.
 - `prefers-reduced-motion` support.
+- Installable on mobile with a branded icon, standalone display mode, and themed launch screen.
 - No external fonts, CDNs, APIs, analytics, or network requests.
 
 ## Registration behavior
