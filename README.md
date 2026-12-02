@@ -80,12 +80,14 @@ Upload `index-preview-qr.png` to the Drive folder. Scan it with a phone camera t
    - Alternatively, choose **Insert → Embed → Embed code** and paste:
 
      ```html
-     <iframe src="https://retail-school-india.vercel.app/" title="Retail School India live preview" width="100%" height="640" style="border:0;" loading="lazy"></iframe>
+     <iframe src="https://retail-school-india.vercel.app/" title="Retail School India live preview" width="100%" height="720" style="border:0;" loading="lazy" referrerpolicy="no-referrer" allowfullscreen></iframe>
      ```
 
-3. Open the Google Site on mobile to see the live page embedded inside it.
+3. Publish the Site and set viewing to **Anyone**.
+4. Open the published Site on mobile to see the live page embedded inside it.
+5. In the Drive folder, choose **New → Shortcut** and paste the published Site URL so the preview is one tap away from Drive.
 
-`google-sites-embed.html` is a standalone, full-screen version of this embed that you can open locally or host anywhere.
+`google-sites-embed.html` is a standalone, full-screen version of this embed. It is published at `https://retail-school-india.vercel.app/google-sites-embed.html` and can be opened directly on any device.
 
 ### D. Live link and home screen
 
