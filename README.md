@@ -13,6 +13,7 @@ A clean, no-build static landing page for the Retail School India seasonal learn
 ```text
 .
 ├── index.html
+├── index-mobile-preview.png
 ├── styles.css
 ├── script.js
 ├── README.md
@@ -79,6 +80,8 @@ PNG captures are included in `screenshots/`:
 - `mobile-390.png` — full-page mobile capture at 390px.
 - `tablet-768.png` — full-page tablet capture at 768px.
 - `desktop-1440.png` — full-page desktop capture at 1440px.
+
+For easy upload to Google Drive (where HTML files do not render as live previews on mobile), a copy of the mobile viewport preview is also included at `index-mobile-preview.png` in the project root.
 
 ## Quality assurance
 
