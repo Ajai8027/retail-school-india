@@ -14,6 +14,8 @@ A clean, no-build static landing page for the Retail School India seasonal learn
 .
 ├── index.html
 ├── index-mobile-preview.png
+├── index-preview-qr.png
+├── google-sites-embed.html
 ├── manifest.webmanifest
 ├── styles.css
 ├── script.js
@@ -59,7 +61,35 @@ To install it as an app-style shortcut with the Retail School icon:
 
 The site includes `manifest.webmanifest`, PNG app icons, an Apple touch icon, and the matching meta tags, so the installed shortcut opens full-screen with the brand icon.
 
-Google Drive does not render HTML files as live websites on mobile — it shows the source or offers a download. Use the live URL above for an interactive preview.
+## Google Drive preview options
+
+Google Drive does not render HTML files as live websites on mobile — it shows the source or offers a download. Use one of these options to make a preview visible from the Drive folder:
+
+### A. Static preview image
+
+Upload `index-mobile-preview.png` to the Drive folder. Drive displays it as an image thumbnail on mobile.
+
+### B. QR code
+
+Upload `index-preview-qr.png` to the Drive folder. Scan it with a phone camera to open the live website.
+
+### C. Google Sites embed
+
+1. Create a page in Google Sites.
+2. Choose **Insert → Embed → By URL** and paste `https://retail-school-india.vercel.app/`.
+   - Alternatively, choose **Insert → Embed → Embed code** and paste:
+
+     ```html
+     <iframe src="https://retail-school-india.vercel.app/" title="Retail School India live preview" width="100%" height="640" style="border:0;" loading="lazy"></iframe>
+     ```
+
+3. Open the Google Site on mobile to see the live page embedded inside it.
+
+`google-sites-embed.html` is a standalone, full-screen version of this embed that you can open locally or host anywhere.
+
+### D. Live link and home screen
+
+Open **https://retail-school-india.vercel.app/** on your phone and use **Add to Home Screen** as described above.
 
 ## Source files
 
